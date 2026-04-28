@@ -5,30 +5,14 @@
   <i>Example layouts from the Overcooked-AI environment</i>
 </p>
 
-## 🚀 Overview
+## Introduction 🥘
 
-This repository provides a **PyTorch implementation of hierarchical policy agents** for the Overcooked-AI environment—a widely used benchmark for cooperative multi-agent reinforcement learning.
+Overcooked-AI is a benchmark environment for fully cooperative human-AI task performance, based on the wildly popular video game [Overcooked](http://www.ghosttowngames.com/overcooked/).
 
-The goal is to learn structured policies that decompose high-level coordination (e.g., task allocation) into low-level actions, enabling more efficient and scalable teamwork between agents.
+The goal of the game is to deliver soups as fast as possible. Each soup requires placing up to 3 ingredients in a pot, waiting for the soup to cook, and then having an agent pick up the soup and delivering it. The agents should split up tasks on the fly and coordinate effectively in order to achieve high reward.
 
----
+You can **try out the game [here](https://humancompatibleai.github.io/overcooked-demo/)** (playing with some previously trained DRL agents). To play with your own trained agents using this interface, or to collect more human-AI or human-human data, you can use the code [here](https://github.com/HumanCompatibleAI/overcooked_ai/tree/master/src/overcooked_demo). 
 
-## 🥘 Environment: Overcooked-AI
-
-Overcooked-AI is a cooperative multi-agent environment inspired by the game *Overcooked*.
-
-### Objective
-Agents must collaborate to:
-- Gather ingredients  
-- Cook soups  
-- Deliver orders efficiently  
-
-Each soup requires:
-1. Adding ingredients (up to 3)  
-2. Waiting for cooking  
-3. Delivering the final dish  
-
-Success depends heavily on **coordination, task division, and timing**.
 
 ---
 
